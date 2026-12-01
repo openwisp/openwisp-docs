@@ -193,6 +193,7 @@ linter
 linux
 loadbalancer
 localhost
+lockfile
 lookups
 loopback
 lua
@@ -271,6 +272,7 @@ programmatically
 proxied
 py
 Pypi
+pytest
 python
 QA
 qualified
