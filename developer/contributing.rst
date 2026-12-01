@@ -241,8 +241,7 @@ Join the OpenWISP organization
 
 Once you have contributed for a while, you can apply to join the OpenWISP
 GitHub organization as a community member: see :doc:`Contributor
-Onboarding <contributor-onboarding>`. It is a prerequisite to apply for
-:doc:`Google Summer of Code <google-summer-of-code>` with OpenWISP.
+Onboarding <contributor-onboarding>`.
 
 Thank You
 ---------
