@@ -24,8 +24,9 @@ Google Summer of Code
 
 .. important::
 
-    Completing the :doc:`contributor onboarding <contributor-onboarding>`
-    is a prerequisite to apply for Google Summer of Code with OpenWISP.
+    We strongly recommend completing :doc:`contributor onboarding
+    <contributor-onboarding>` before applying. We prioritize applicants
+    who have already connected with our community.
 
 If you are reading this page you are probably considering OpenWISP as a
 possible mentoring organization for the `Google Summer of Code

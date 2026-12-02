@@ -2,12 +2,17 @@ Contributor Onboarding
 ======================
 
 Contributors who have shown that they understand, test and maintain their
-work can join the OpenWISP GitHub organization as community members.
+work can join the OpenWISP GitHub organization as community members. We
+encourage members to collaborate with the community, for example by
+helping other contributors and reviewing their work, not just focusing on
+their own pull requests.
 
 .. important::
 
-    Completing the contributor onboarding is a prerequisite to apply for
-    :doc:`Google Summer of Code <google-summer-of-code>` with OpenWISP.
+    We strongly recommend completing contributor onboarding before
+    applying for :doc:`Google Summer of Code <google-summer-of-code>` with
+    OpenWISP. We prioritize applicants who have already connected with our
+    community.
 
 **Table of Contents:**
 
@@ -37,9 +42,10 @@ Before applying, make sure you have:
   `netjsonconfig <https://github.com/openwisp/netjsonconfig>`__), with a
   ``[fix]``, ``[change]`` or ``[feature]`` title (see the :ref:`commit
   message conventions <openwisp_commit_message_style_guidelines>`).
-- **Attended two weekly meetings**: see :ref:`openwisp_weekly_meeting`.
-- **Starred at least 10 OpenWISP repositories**, including
-  `openwisp-controller
+- **Attended two** :ref:`weekly meetings <openwisp_weekly_meeting>`.
+- **Starred at least** `10 OpenWISP repositories
+  <https://github.com/orgs/openwisp/repositories?q=visibility%3Apublic+fork%3Afalse+archived%3Afalse+sort%3Astars>`__,
+  including `openwisp-controller
   <https://github.com/openwisp/openwisp-controller>`__, `openwisp-radius
   <https://github.com/openwisp/openwisp-radius>`__,
   `openwisp-firmware-upgrader
@@ -48,9 +54,7 @@ Before applying, make sure you have:
   <https://github.com/openwisp/openwisp-monitoring>`__,
   `openwisp-network-topology
   <https://github.com/openwisp/openwisp-network-topology>`__ and
-  `netjsonconfig <https://github.com/openwisp/netjsonconfig>`__. Star the
-  repositories in `this list
-  <https://github.com/orgs/openwisp/repositories?q=visibility%3Apublic+fork%3Afalse+archived%3Afalse+sort%3Astars>`__.
+  `netjsonconfig <https://github.com/openwisp/netjsonconfig>`__.
 - **A public GitHub profile** with your full name, a `public email address
   <https://github.com/settings/profile>`__ and the text "Contributing to
   OpenWISP" in your bio or `profile README

@@ -26,16 +26,6 @@ yourself in `our main communication channel
 <https://matrix.to/#/#openwisp_general:gitter.im>`_, share feedback, or
 tell us about your OpenWISP derivative work.
 
-.. _openwisp_weekly_meeting:
-
-Join the weekly meeting
------------------------
-
-Contributors are welcome to join our weekly meeting to discuss ongoing
-work. You can find it in `our public calendar
-<https://calendar.google.com/calendar/embed?src=c_8f87311955c0fd28d85d64c6e9799c9f5bbfa0debb9deb64b3b7a0e6ed37592d%40group.calendar.google.com&ctz=Europe%2FRome>`_,
-which lists all our public events and which you can subscribe to.
-
 .. _openwisp_look_for_open_issues:
 
 Look for "validated" issues
@@ -90,6 +80,16 @@ announce your intention to work on it by leaving a comment in the issue**.
     nor repository collaborators, pull requests that do not target a
     validated issue are automatically flagged as invalid and closed after
     24 hours.
+
+.. _openwisp_weekly_meeting:
+
+Join the weekly meeting
+-----------------------
+
+Contributors are welcome to join our weekly meeting to discuss ongoing
+work. You can find it in `our public calendar
+<https://calendar.google.com/calendar/embed?src=c_8f87311955c0fd28d85d64c6e9799c9f5bbfa0debb9deb64b3b7a0e6ed37592d%40group.calendar.google.com&ctz=Europe%2FRome>`_,
+which lists all our public events and which you can subscribe to.
 
 Priorities for the next release
 -------------------------------
@@ -241,8 +241,8 @@ Join the OpenWISP organization
 
 Once you have contributed for a while, you can apply to join the OpenWISP
 GitHub organization as a community member: see :doc:`Contributor
-Onboarding <contributor-onboarding>`. It is a prerequisite to apply for
-:doc:`Google Summer of Code <google-summer-of-code>` with OpenWISP.
+Onboarding <contributor-onboarding>`. We strongly recommend it to
+:doc:`Google Summer of Code <google-summer-of-code>` applicants.
 
 Thank You
 ---------
