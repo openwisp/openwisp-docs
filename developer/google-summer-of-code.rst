@@ -22,6 +22,12 @@ Google Summer of Code
     2025
     <https://summerofcode.withgoogle.com/programs/2025/organizations/openwisp>`_.
 
+.. important::
+
+    We strongly recommend completing :doc:`contributor onboarding
+    <contributor-onboarding>` before applying. We prioritize applicants
+    who have already connected with our community.
+
 If you are reading this page you are probably considering OpenWISP as a
 possible mentoring organization for the `Google Summer of Code
 <https://summerofcode.withgoogle.com/>`_, that's great!
