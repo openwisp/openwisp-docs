@@ -127,6 +127,6 @@ Privacy
 -------
 
 Only OpenWISP reviewers can see the answers of the form, which are used
-only to review the application. Keep the video links working until a
-decision is made; afterwards you can delete the videos. Applications are
-deleted 30 days after the decision.
+only to review the application. The videos you host yourself can be
+deleted once a decision is made, and the application data is deleted
+automatically 30 days after the decision.
