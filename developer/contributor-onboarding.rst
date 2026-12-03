@@ -42,6 +42,21 @@ Before applying, make sure you have:
   `netjsonconfig <https://github.com/openwisp/netjsonconfig>`__), with a
   ``[fix]``, ``[change]`` or ``[feature]`` title (see the :ref:`commit
   message conventions <openwisp_commit_message_style_guidelines>`).
+- **Reviewed at least six pull requests** opened by others, each a
+  **different** pull request in OpenWISP repositories: several reviews of
+  the same pull request count as one. Each review must follow
+  :ref:`openwisp_reviewing_pull_requests`: real manual testing, a screen
+  recording and screenshots of it in the review itself, and your own
+  feedback. We reject applications with AI-generated reviews or reviews
+  without manual testing. The pull request can be open, closed or merged,
+  but following up to help get it merged is a positive sign. To copy the
+  link of a review, open the "..." menu on the review and choose "Copy
+  link".
+- **Followed OpenWISP** on at least one of `Fosstodon
+  <https://fosstodon.org/@openwisp>`__, `LinkedIn
+  <https://www.linkedin.com/company/openwisp>`__, `X
+  <https://x.com/openwisp>`__ or `Facebook
+  <https://facebook.com/openwisp>`__.
 - **Attended two** :ref:`weekly meetings <openwisp_weekly_meeting>`.
 - **Starred at least** `10 OpenWISP repositories
   <https://github.com/orgs/openwisp/repositories?q=visibility%3Apublic+fork%3Afalse+archived%3Afalse+sort%3Astars>`__,
@@ -64,9 +79,19 @@ Before applying, make sure you have:
   real person.
 - **A screen recording of testing your networking module pull request**,
   in which you show the issue, demonstrate your fix and explain what you
-  did.
+  did. Post the recording in the description of your pull request or in a
+  comment on it, and share the link to it in the form: open the "..." menu
+  on the description or comment and choose "Copy link".
 
-Upload both videos to any host you like and share links anyone can open.
+Upload the introduction video to any host you like and share a link anyone
+can open. The recording of your networking module pull request can be
+uploaded to any host or attached directly on GitHub.
+
+Reviews are required because verifying a pull request takes maintainers
+more time than sending one, so many pull requests alone do not help the
+project. Reviewing and testing the work of others shows that you can help
+the community, and helping each other is what keeps an open source project
+going.
 
 How to Apply
 ------------
