@@ -80,12 +80,20 @@ Before applying, make sure you have:
   <https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme>`__.
 - **A short introduction video**, about one minute, in which you introduce
   yourself and your background, showing your face. It confirms you are a
-  real person. Upload it to any host and share a link anyone can open.
+  real person. Upload the video to any hosting service. In the form, share
+  a link that anyone can open.
 - **A screen recording of testing your networking module pull request**,
-  in which you show the issue, demonstrate your fix and explain what you
-  did. Attach the video, or a link to it on any host, in the description
-  of the pull request or in a comment on it, and share the link to that
-  description or comment in the form.
+  in which you show the issue, demonstrate your fix and explain your
+  changes. Share it in the form in one of these ways:
+
+  - Upload the video to any hosting service and share its link directly in
+    the form.
+  - Attach the video file to the description of your pull request or to a
+    comment on it, and share the link to that description or comment in
+    the form.
+  - Upload the video to any hosting service, add its link to the
+    description of your pull request or to a comment on it, and share the
+    link to that description or comment in the form.
 
 Reviews are required because verifying a pull request takes maintainers
 more time than sending one, so many pull requests alone do not help the
