@@ -9,10 +9,8 @@ their own pull requests.
 
 .. important::
 
-    We strongly recommend completing contributor onboarding before
-    applying for :doc:`Google Summer of Code <google-summer-of-code>` with
-    OpenWISP. We prioritize applicants who have already connected with our
-    community.
+    Completing contributor onboarding is required to apply for
+    :doc:`Google Summer of Code <google-summer-of-code>` with OpenWISP.
 
 **Table of Contents:**
 
