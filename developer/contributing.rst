@@ -205,10 +205,6 @@ After pushing your changes to your fork, prepare a PR:
   previous commits)
 - once the checks pass and maintainers approve the PR, we will merge it,
   squashing multiple commits into one
-- **Pull request reviews**: help maintainers by reviewing open PRs whose
-  CI checks pass and whose AI review comments are resolved. A screen
-  recording of your testing is very much appreciated by the community, see
-  :ref:`openwisp_reviewing_pull_requests`
 
 4. Avoiding unnecessary changes
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

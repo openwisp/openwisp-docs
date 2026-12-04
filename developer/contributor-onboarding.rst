@@ -57,16 +57,20 @@ Before applying, make sure you have:
   `netjsonconfig <https://github.com/openwisp/netjsonconfig>`__), with a
   ``[fix]``, ``[change]`` or ``[feature]`` title (see the :ref:`commit
   message conventions <openwisp_commit_message_style_guidelines>`).
-- **Reviewed at least six pull requests** opened by others, each a
-  **different** pull request in OpenWISP repositories: several reviews of
-  the same pull request count as one. Each review must follow
-  :ref:`openwisp_reviewing_pull_requests`: real manual testing, a screen
-  recording and screenshots of it in the review itself, and your own
-  feedback. We reject applications with AI-generated reviews or reviews
-  without manual testing. The pull request can be open, closed or merged,
-  but following up to help get it merged is a positive sign. To copy the
-  link of a review, open the "..." menu on the review and choose "Copy
-  link", then paste the six links in the form.
+- **Reviewed at least six different pull requests** opened by other
+  contributors in OpenWISP repositories.
+
+  - Follow the guidelines in :ref:`openwisp_reviewing_pull_requests` for
+    every review.
+  - AI-generated reviews and reviews without manual testing will lead to
+    rejection of your application.
+  - Multiple reviews of the same pull request count as one.
+  - Pull requests can be open, closed or merged. Following up and helping
+    get them merged is encouraged.
+
+  Submit links to all six reviews in the application form. To copy a
+  review link, click the "..." menu on the review and select "Copy link".
+
 - **Attended two** :ref:`weekly meetings <openwisp_weekly_meeting>`.
 - **A public GitHub profile** with your full name, a `public email address
   <https://github.com/settings/profile>`__ and the text "Contributing to
@@ -74,16 +78,12 @@ Before applying, make sure you have:
   <https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme>`__.
 - **A short introduction video**, about one minute, in which you introduce
   yourself and your background, showing your face. It confirms you are a
-  real person.
+  real person. Upload it to any host and share a link anyone can open.
 - **A screen recording of testing your networking module pull request**,
   in which you show the issue, demonstrate your fix and explain what you
-  did. Post the recording in the description of your pull request or in a
-  comment on it, and share the link to it in the form: open the "..." menu
-  on the description or comment and choose "Copy link".
-
-Upload the introduction video to any host you like and share a link anyone
-can open. The recording of your networking module pull request can be
-uploaded to any host or attached directly on GitHub.
+  did. Attach the video, or a link to it on any host, in the description
+  of the pull request or in a comment on it, and share the link to that
+  description or comment in the form.
 
 Reviews are required because verifying a pull request takes maintainers
 more time than sending one, so many pull requests alone do not help the
