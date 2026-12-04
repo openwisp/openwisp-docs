@@ -147,6 +147,10 @@ Here's a few quick tricks you can use to become a star in our community:
   questions
 - try to participate in the community, if a fellow member is in need of
   help and you know how to help him, please do so, we will reward you
+- become an OpenWISP community member by completing the :doc:`contributor
+  onboarding <contributor-onboarding>`: being a community member is
+  considered a plus and we prioritize the GSoC applications of community
+  members
 
 Project Ideas & Past Projects
 -----------------------------

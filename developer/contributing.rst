@@ -248,8 +248,9 @@ Reviewing pull requests
 Reviewing the pull requests of other contributors is one of the most
 useful ways to help the project. In each review:
 
-- **Test the change manually** on your local setup: reproduce the issue
-  first, then check that the pull request solves it.
+- **Test the change manually** on your local setup: for a bug fix,
+  reproduce the issue first, then check that the pull request solves it;
+  for a new feature, demonstrate how it works.
 - **Include a screen recording and screenshots** of your testing in the
   review itself.
 - **Give your own feedback**: what you tested, what works, what does not,

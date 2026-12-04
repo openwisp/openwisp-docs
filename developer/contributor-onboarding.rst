@@ -27,6 +27,23 @@ Before applying, make sure you have:
 
 - **Read and accepted** the :doc:`Contributing Guidelines <contributing>`
   and the :ref:`Anti AI Spam Policy <anti_spam_policy>`.
+- **Starred at least** `10 OpenWISP repositories
+  <https://github.com/orgs/openwisp/repositories?q=visibility%3Apublic+fork%3Afalse+archived%3Afalse+sort%3Astars>`__,
+  including `openwisp-controller
+  <https://github.com/openwisp/openwisp-controller>`__, `openwisp-radius
+  <https://github.com/openwisp/openwisp-radius>`__,
+  `openwisp-firmware-upgrader
+  <https://github.com/openwisp/openwisp-firmware-upgrader>`__,
+  `openwisp-monitoring
+  <https://github.com/openwisp/openwisp-monitoring>`__,
+  `openwisp-network-topology
+  <https://github.com/openwisp/openwisp-network-topology>`__ and
+  `netjsonconfig <https://github.com/openwisp/netjsonconfig>`__.
+- **Followed OpenWISP** on at least one of `Fosstodon
+  <https://fosstodon.org/@openwisp>`__, `LinkedIn
+  <https://www.linkedin.com/company/openwisp>`__, `X
+  <https://x.com/openwisp>`__ or `Facebook
+  <https://facebook.com/openwisp>`__.
 - **Three merged pull requests** in `OpenWISP repositories
   <https://github.com/orgs/openwisp/repositories?q=visibility%3Apublic+fork%3Afalse+archived%3Afalse+sort%3Astars>`__,
   opened by you. The third one must be in a networking module
@@ -51,25 +68,8 @@ Before applying, make sure you have:
   without manual testing. The pull request can be open, closed or merged,
   but following up to help get it merged is a positive sign. To copy the
   link of a review, open the "..." menu on the review and choose "Copy
-  link".
-- **Followed OpenWISP** on at least one of `Fosstodon
-  <https://fosstodon.org/@openwisp>`__, `LinkedIn
-  <https://www.linkedin.com/company/openwisp>`__, `X
-  <https://x.com/openwisp>`__ or `Facebook
-  <https://facebook.com/openwisp>`__.
+  link", then paste the six links in the form.
 - **Attended two** :ref:`weekly meetings <openwisp_weekly_meeting>`.
-- **Starred at least** `10 OpenWISP repositories
-  <https://github.com/orgs/openwisp/repositories?q=visibility%3Apublic+fork%3Afalse+archived%3Afalse+sort%3Astars>`__,
-  including `openwisp-controller
-  <https://github.com/openwisp/openwisp-controller>`__, `openwisp-radius
-  <https://github.com/openwisp/openwisp-radius>`__,
-  `openwisp-firmware-upgrader
-  <https://github.com/openwisp/openwisp-firmware-upgrader>`__,
-  `openwisp-monitoring
-  <https://github.com/openwisp/openwisp-monitoring>`__,
-  `openwisp-network-topology
-  <https://github.com/openwisp/openwisp-network-topology>`__ and
-  `netjsonconfig <https://github.com/openwisp/netjsonconfig>`__.
 - **A public GitHub profile** with your full name, a `public email address
   <https://github.com/settings/profile>`__ and the text "Contributing to
   OpenWISP" in your bio or `profile README
