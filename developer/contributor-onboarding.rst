@@ -79,9 +79,9 @@ Before applying, make sure you have:
   real person.
 - **A screen recording of testing your networking module pull request**,
   in which you show the issue, demonstrate your fix and explain what you
-  did. Post the recording in the description of your pull request or in a
-  comment on it, and share the link to it in the form: open the "..." menu
-  on the description or comment and choose "Copy link".
+  did. Post the recording in a comment on your pull request and share the
+  link to that comment in the form: open the "..." menu on the comment and
+  choose "Copy link".
 
 Upload the introduction video to any host you like and share a link anyone
 can open. The recording of your networking module pull request can be
