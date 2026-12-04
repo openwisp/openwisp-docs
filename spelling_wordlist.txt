@@ -110,6 +110,7 @@ firmware
 firmwareless
 firmwares
 formatter
+Fosstodon
 fping
 freeradius
 frontend
@@ -188,6 +189,7 @@ letsencrypt
 lifecycle
 lightning
 Linkable
+LinkedIn
 Linksys
 linter
 linux

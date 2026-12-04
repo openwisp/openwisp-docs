@@ -180,7 +180,9 @@ Moreover, keep the following guidelines in mind:
 
 Send one pull request (PR) for each focused change. For bigger PRs
 involving multiple related features or changes, multiple commits (one per
-feature or change) are acceptable.
+feature or change) are acceptable. Reviews of the PRs of other
+contributors are also very much appreciated, with a proper recording of
+how you tested the change.
 
 After pushing your changes to your fork, prepare a PR:
 
@@ -233,6 +235,25 @@ push and block the push if the checks fail.
 
 Follow the repository's ``AGENTS.md`` file for formatting guidance and any
 required automatic formatting tools.
+
+.. _openwisp_reviewing_pull_requests:
+
+Reviewing pull requests
+-----------------------
+
+Reviewing the pull requests of other contributors is one of the most
+useful ways to help the project. In each review:
+
+- **Test the change manually** on your local setup: for a bug fix,
+  reproduce the issue first, then check that the pull request solves it;
+  for a new feature, demonstrate how it works.
+- **Include a screen recording and screenshots** of your testing in the
+  review itself.
+- **Give your own feedback**: what you tested, what works, what does not,
+  and any case that seems missing.
+
+We already run automated AI reviews, so AI-generated reviews add nothing.
+Reviews without manual testing and your own feedback are not useful.
 
 .. _openwisp_contributor_onboarding:
 
