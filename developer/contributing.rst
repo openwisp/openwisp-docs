@@ -81,6 +81,16 @@ announce your intention to work on it by leaving a comment in the issue**.
     validated issue are automatically flagged as invalid and closed after
     24 hours.
 
+.. _openwisp_weekly_meeting:
+
+Join the weekly meeting
+-----------------------
+
+Contributors are welcome to join our weekly meeting to discuss ongoing
+work. You can find it in `our public calendar
+<https://calendar.google.com/calendar/embed?src=c_8f87311955c0fd28d85d64c6e9799c9f5bbfa0debb9deb64b3b7a0e6ed37592d%40group.calendar.google.com&ctz=Europe%2FRome>`_,
+which lists all our public events and which you can subscribe to.
+
 Priorities for the next release
 -------------------------------
 
@@ -170,7 +180,9 @@ Moreover, keep the following guidelines in mind:
 
 Send one pull request (PR) for each focused change. For bigger PRs
 involving multiple related features or changes, multiple commits (one per
-feature or change) are acceptable.
+feature or change) are acceptable. Reviews of the PRs of other
+contributors are also very much appreciated, with a proper recording of
+how you tested the change.
 
 After pushing your changes to your fork, prepare a PR:
 
@@ -223,6 +235,35 @@ push and block the push if the checks fail.
 
 Follow the repository's ``AGENTS.md`` file for formatting guidance and any
 required automatic formatting tools.
+
+.. _openwisp_reviewing_pull_requests:
+
+Reviewing pull requests
+-----------------------
+
+Reviewing the pull requests of other contributors is one of the most
+useful ways to help the project. In each review:
+
+- **Test the change manually** on your local setup: for a bug fix,
+  reproduce the issue first, then check that the pull request solves it;
+  for a new feature, demonstrate how it works.
+- **Include a screen recording and screenshots** of your testing in the
+  review itself.
+- **Give your own feedback**: what you tested, what works, what does not,
+  and any case that seems missing.
+
+We already run automated AI reviews, so AI-generated reviews add nothing.
+Reviews without manual testing and your own feedback are not useful.
+
+.. _openwisp_contributor_onboarding:
+
+Join the OpenWISP organization
+------------------------------
+
+Once you have contributed for a while, you can apply to join the OpenWISP
+GitHub organization as a community member: see :doc:`Contributor
+Onboarding <contributor-onboarding>`. We strongly recommend it to
+:doc:`Google Summer of Code <google-summer-of-code>` applicants.
 
 Thank You
 ---------
