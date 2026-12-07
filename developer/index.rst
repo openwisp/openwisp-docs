@@ -11,6 +11,7 @@ OpenWISP.
     :maxdepth: 2
 
     contributing
+    contributor-onboarding
     hacking-openwisp-python-django
     google-summer-of-code
     gsoc-ideas-2026
