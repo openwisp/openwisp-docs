@@ -8,17 +8,31 @@ Deploying OpenWISP Pro on AWS
 
     OpenWISP Pro deployment architecture on AWS.
 
-**OpenWISP Pro** is a cloud image that you can launch from AWS
-Marketplace. This tutorial walks you through subscribing to the image,
-deploying it with a CloudFormation template or manually, and configuring
-OpenWISP.
+**OpenWISP Pro** is a professional-grade cloud image designed to make
+installing and operating an optimized and secure OpenWISP instance easier.
 
-.. important::
+You can launch it from AWS Marketplace and benefit from:
 
-    Be among the first to deploy OpenWISP Pro from AWS Marketplace.
-    Register through the `interest form
-    <https://form.jotform.com/260416646535055>`_ to receive availability
-    updates.
+- **Guided setup and management**: The included ``openwisp-ctl`` tool
+  provides a wizard for installation and reconfiguration and helps manage
+  common operations, such as restarting services, checking their status,
+  and viewing logs.
+- **Performance and stability**: The operating system, kernel, and
+  application are pre-optimized.
+- **Easier upgrades and migrations**: The ``openwisp-ctl upgrade`` command
+  helps keep OpenWISP up to date with compatible patch releases. New CVEs
+  and security vulnerabilities are continually discovered in software and
+  its dependencies. The image makes it easier to apply available security
+  fixes, keeping everything up to date and secure. Persistent data is
+  stored separately from the application, helping you move to a new
+  instance when needed.
+- **Security and connectivity**: Secure-by-default settings, optional
+  automated Let's Encrypt certificates, and an included management VPN
+  help protect access to your deployment and devices.
+- **RADIUS included**: The image includes the OpenWISP RADIUS module.
+
+This tutorial walks you through subscribing to the image, deploying it
+with a CloudFormation template or manually, and configuring OpenWISP.
 
 .. contents:: **Table of Contents**:
     :depth: 2

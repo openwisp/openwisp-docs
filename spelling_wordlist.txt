@@ -21,6 +21,7 @@ backport
 backports
 backward
 balancer
+behaviour
 benchmarking
 bind
 bitbucket
@@ -32,6 +33,7 @@ bugfix
 bugfixes
 campus
 cancelled
+Cancelling
 captcha
 cd
 certbot
@@ -105,8 +107,10 @@ filesystem
 filesystems
 firewalld
 firmware
+firmwareless
 firmwares
 formatter
+Fosstodon
 fping
 freeradius
 frontend
@@ -185,11 +189,13 @@ letsencrypt
 lifecycle
 lightning
 Linkable
+LinkedIn
 Linksys
 linter
 linux
 loadbalancer
 localhost
+lockfile
 lookups
 loopback
 lua
@@ -268,6 +274,7 @@ programmatically
 proxied
 py
 Pypi
+pytest
 python
 QA
 qualified
@@ -283,6 +290,7 @@ reconnection
 redis
 redux
 reflashed
+reflashing
 releaser
 Releaser
 repo
@@ -323,6 +331,7 @@ subfield
 subnet
 subnets
 Subnets
+subpackages
 Supervisord
 swappable
 Swapper
