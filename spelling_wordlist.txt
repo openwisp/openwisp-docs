@@ -68,6 +68,7 @@ cryptographic
 css
 csv
 csvfile
+Ctrl
 curl
 customizable
 customizations
@@ -114,6 +115,7 @@ Fosstodon
 fping
 freeradius
 frontend
+fullscreen
 Geckodriver
 Gemini
 geo
@@ -324,6 +326,8 @@ SSID
 ssl
 standardization
 staticfiles
+stderr
+stdout
 stylelint
 subclasses
 subdirectory
@@ -375,6 +379,7 @@ upgrader
 upgraders
 uptime
 urlconf
+user-guide
 uspot
 utils
 uwsgi
