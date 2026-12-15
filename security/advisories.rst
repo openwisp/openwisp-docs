@@ -5,6 +5,9 @@ Published OpenWISP security advisories and historical security fixes are
 listed below, most recent first. Follow the links for details and upgrade
 guidance.
 
+- **2026-12-15, OpenWISP Users (GHSA-qfw5-vr8v-g32c):** `Organization
+  managers can create global shared objects through the REST API
+  <https://github.com/openwisp/openwisp-users/security/advisories/GHSA-qfw5-vr8v-g32c>`_.
 - **2026-11-19, Docker OpenWISP 26.09.5:** `Updated Nginx to 1.31.9 to
   address security vulnerabilities
   <https://github.com/openwisp/docker-openwisp/releases/tag/26.09.5>`_.
