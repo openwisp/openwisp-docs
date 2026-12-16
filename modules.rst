@@ -6,6 +6,7 @@ Modules
 
     users/index
     controller/index
+    webshell/index
     monitoring/index
     network-topology/index
     firmware-upgrader/index
